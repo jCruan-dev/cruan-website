@@ -1,0 +1,29 @@
+/* 
+
+Used for other html except the index.
+Uses the same palette as style.css
+
+*/
+
+/* About */
+.story-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: center;
+}
+
+.story-image {
+    width: 100%;
+    height: 18rem;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+
+
+
+
+
+
+
