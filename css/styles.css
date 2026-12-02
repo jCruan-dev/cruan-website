@@ -6,19 +6,35 @@ Uses the same palette as style.css
 */
 
 /* About */
+.about p {
+    text-align: justify;
+}
+
 .story-layout {
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.5rem;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
     align-items: center;
+}
+
+@media (max-width: 768px) {
+    .story-layout {
+        grid-template-columns: 1fr;
+    }
 }
 
 .story-image {
     width: 100%;
-    height: 18rem;
+    height: 22rem;
     object-fit: cover;
-    border-radius: 8px;
+    object-position: center 25%;
+    border-radius: 16px;
 }
+
+.check-list li {
+    margin-bottom: .75rem;
+}
+
 
 
 
