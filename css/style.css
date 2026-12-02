@@ -149,6 +149,10 @@ main .hero {
     border-radius: 8px;
 }
 
+.about h2 + p {
+    text-align: justify;
+}
+
 /* Highlights */
 .feature-grid {
     display: grid;
