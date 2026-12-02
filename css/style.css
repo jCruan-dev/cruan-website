@@ -6,6 +6,7 @@ Forest Green: #2F5D3A (header, footer, headings)
 Blossom Pink: #E8A0BF (button, hover, accents)
 Pastel Rose: #F6DCE6 (hero background)
 Cream Can: #F4C95D (button hover)
+Off White: #faf7f5   (contrast)
 */
 
 /* Base style */
@@ -170,6 +171,36 @@ main .hero {
 
 .feature p {
     margin: 0;
+}
+
+/* Seasonal Arrangements */
+.seasonal-arrangements {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #faf7f5;
+}
+
+.seasonal-arrangements h4 {
+    font-family: "Playfair Display", serif;
+    color: #2F5D3A;
+    line-height: 1.25;
+    text-align: justify;
+    margin: 0 0 0.5rem;
+    font-size: 1.2rem;
+}
+
+.seasonal-arrangements p {
+    margin: 0;
+    text-align: justify;
+    font-size: 1rem;
+    margin-bottom: 3rem;
+}
+
+.seasonal-arrangements h2 + p {
+    margin: 0;
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
 }
 
 /* Footer */
