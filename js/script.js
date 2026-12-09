@@ -149,5 +149,13 @@ if (modal) {
 
     });
 
-    /* a
+    /* add to cart */
+    document.getElementById("add-cart").addEventListener("click", function () {
+        var title = document.getElementById("modalTitle").textContent;
+        var size = document.getElementById("sizeSelect").value;
+        var qty = document.getElementById("qtyInout").value;
+
+        alert("Added to cart:\n" + qty + "x " + title + " (" + size + ")");
+        closeModal();
+    });
 }
