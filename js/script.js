@@ -56,4 +56,49 @@ if (signinForm) {
     var fieldPhone = document.getElementById("signin-phone");
     var fieldAddress = document.getElementById("signin-address");
     var fieldZip = document.getElementById("signin-zip");
+
+    /* chamge a page depending on whether a user is signed in or not */
+    function showSignedIn(person) {
+        signinHeading.textContent = "Welcome back, " + person.name.split(" ")[0];
+        signinButton.textContent = "Save Details";
+        signoutButton.classList.remove("hidden");
+    }
+
+    function showSignedOut() {
+        signinHeading.textContent = "Sign In";
+        signinButton.textContent = "Sign In";
+        signoutButton.classList.add("hidden");
+    }
+
+    /* automatically fill in forms with account details */
+    if (user) {
+        fieldName.value = user.name;
+        fieldEmail.value = user.email;
+        fieldPhone.value = user.phone;
+        fieldAddress.value = user.address;
+        fieldZip.value = user.zip;
+        showSignedIn(user);
+    }
+
+    signinForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        var details = {
+            name: fieldName.value.trim(),
+            email: fieldEmail.value.trim(),
+            phone: fieldPhone.value.trim(),
+            address: fieldAddress.value.trim(),
+            zip: fieldZip.value.trim()
+        };
+
+        if (saveUser(details)) {
+            showSignedIn(details);
+            updateAccountLink();
+            signinMessage.className = "message success";
+            signinMessage.textContent = "You are signed in as " + details.name + ". We will fill in your details when you order.";
+        } else {
+            signinMessage.className = "message error";
+            signinMessage.textContent = "Sorry, your browser would not let us save your details.";
+        }
+    })
 }
