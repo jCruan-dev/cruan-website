@@ -48,7 +48,7 @@ var signinForm = document.getElementById("signin-form");
 if (signinForm) {
     var signinHeading = document.getElementById("signin-heading");
     var signinButton = document.getElementById("signin-button");
-    var signoutButton = document.getElementById("signoutt-button");
+    var signoutButton = document.getElementById("signout-button");
     var signinMessage = document.getElementById("signin-message");
 
     var fieldName = document.getElementById("signin-name");
@@ -122,7 +122,7 @@ if (modal) {
         document.getElementById("modalPrice").textContent = card.dataset.proce;
         document.getElementById("modalImg").src = card.dataset.img;
         document.getElementById("modalImg").alt = card.dataset.title;
-        document.getElementById("gtyInput").value = 1;
+        document.getElementById("qtyInput").value = 1;
         modal.classList.add("open");
     }
 
@@ -153,7 +153,7 @@ if (modal) {
     document.getElementById("add-cart").addEventListener("click", function () {
         var title = document.getElementById("modalTitle").textContent;
         var size = document.getElementById("sizeSelect").value;
-        var qty = document.getElementById("qtyInout").value;
+        var qty = document.getElementById("qtyInput").value;
 
         alert("Added to cart:\n" + qty + "x " + title + " (" + size + ")");
         closeModal();
@@ -331,7 +331,7 @@ filterButtons.forEach(function (button) {
             if (filter === "all" || item.dataset.category === filter) {
                 item.classList.remove("hidden");
             } else {
-                item.classList,add("hidden");
+                item.classList.add("hidden");
             }
         });
     });
