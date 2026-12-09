@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Gallery | Yamanaka Flowers</title>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+                
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/inner-pages.css">
+    </head>
+    <body>
+        <!-- Header: business name, logo, and nav buttons -->
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Yamanaka Flowers logo" class="logo">
+                <span class="brand-name">Yamanaka Flowers</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services &amp; Catalog</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+                    <li><a href="signin.html" id="account-link">Sign In</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Page banner -->
+            <section class="hero">
+                <h1>Gallery</h1>
+                <p class="tagline">A look at our signature arrangements and seasonal collectios.</p>
+            </section>
+
+            <!-- Gallery section -->
+            <section id="gallery">
+                <h2>Our Work</h2>
+                <p>Tap a button to filter the photos by collection.</p>
+
+                <!-- Filter buttons (js)-->
+                <div class="filter-buttons">
+                    <button type="button" class="filter-button active-filter" data-filter="all">All</button>
+                    <button type="button" class="filter-button" data-filter="signature">Signature</button>
+                    <button type="button" class="filter-button" data-filter="summer">Summer</button>
+                    <button type="button" class="filter-button" data-filter="autumn">Autumn</button>
+                    <button type="button" class="filter-button" data-filter="spring">Spring</button>
+                </div>
+                <div class="gallery-grid">
+                    <div class="gallery-item" data-category="signature">
+                        <img src="images/arrangement1.jpg" alt="Signature arrangement 1">
+                        <p>Signature Arrangement 1</p>
+                    </div>
+                    <div class="gallery-item" data-category="signature">
+                        <img src="images/arrangement2.jpg" alt="Signature arrangement 2">
+                        <p>Signature Arrangement 2</p>
+                    </div>
+                    <div class="gallery-item" data-category="signature">
+                        <img src="images/arrangement3.jpg" alt="Signature arrangement 3">
+                        <p>Signature Arrangement 3</p>
+                    </div>
+                    <div class="gallery-item" data-category="summer">
+                        <img src="images/seasonal-summer1.jpg" alt="Summer sunburst arrangement 1">
+                        <p>Summer Sunburst</p>
+                    </div>
+                    <div class="gallery-item" data-category="summer">
+                        <img src="images/seasonal-summer2.jpg" alt="Summer sunburst arrangement 2">
+                        <p>Summer Sunburst</p>
+                    </div>
+                    <div class="gallery-item" data-category="summer">
+                        <img src="images/seasonal-summer3.jpg" alt="Summer sunburst arrangement 3">
+                        <p>Summer Sunburst</p>
+                    </div>
+                    <div class="gallery-item" data-category="autumn">
+                        <img src="images/seasonal-autumn1.jpg" alt="Autumn Harvest arrangement 1">
+                        <p>Autumn Harvest</p>
+                    </div>
+                    <div class="gallery-item" data-category="autumn">
+                        <img src="images/seasonal-autumn2.jpg" alt="Autumn Harvest arrangement 2">
+                        <p>Autumn Harvest</p>
+                    </div>
+                    <div class="gallery-item" data-category="autumn">
+                        <img src="images/seasonal-autumn3.jpg" alt="Autumn Harvest arrangement 3">
+                        <p>Autumn Harvest</p>
+                    </div>
+                    <div class="gallery-item" data-category="spring">
+                        <img src="images/seasonal-spring1.jpg" alt="Spring Bloom arrangement 1">
+                        <p>Spring Bloom</p>
+                    </div>
+                    <div class="gallery-item" data-category="spring">
+                        <img src="images/seasonal-spring2.jpg" alt="Spring Bloom arrangement 2">
+                        <p>Spring Blooom</p>
+                    </div>
+                    <div class="gallery-item" data-category="spring">
+                        <img src="images/seasonal-spring3.jpg" alt="Spring Bloom arrangement 3">
+                        <p>Spring Bloom</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <p>Yamanaka Flowers, Village of Konohagakure</p>
+            <p>Email: yamanakaflowers@gmail.com | Phone: 0991 345 4710</p>
+            <p>&copy; 2026 Yamanaka Flowers. Website developed by Jhairine A. Cruan.</p>
+        </footer>
+    </body>
+</html>
