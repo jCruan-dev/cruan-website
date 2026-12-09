@@ -13,4 +13,91 @@
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/inner-pages.css">
     </head>
+
+    <body>
+
+        <!-- Header: business name, logo, and nav buttons -->
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Yamanaka Flowers logo" class="logo">
+                <span class="brand-name">Yamanaka Flowers</span>
+            </a>
+
+        <!-- Navigation -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services &amp; Catalog</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="active">Contact &amp; Inquiries</a></li>
+                    <li><a href="signin.html" id="account-link">Sign In</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Page banner -->
+            <section class="hero">
+                <h1>Contact &amp; Inquiries</h1>
+                <p class="tagline">Questions or a custom event? Send us a message.</p>
+            </section>
+
+            <!-- Inquiry form section -->
+            <section id="inquiry">
+                <h2>Send an Inquiry</h2>
+                <p>Ask a question or book a custom event consultation.</p>
+
+                <form class="form" id="contact-form">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="topic">What is this about?</label>
+                    <select id="topic" name="topic">
+                        <option>General questions</option>
+                        <option>Custom event consultation</option>
+                        <option>Order or delivery help</option>
+                    </select>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+
+                <!-- Thank you message (js)-->
+                <p class="message" id="contact-message"></p>
+            </section>
+
+            <!-- Store details section -->
+            <section id="details">
+                <h2>Visit the shop</h2>
+                <div class="feature-grid">
+                    <div class="feature">
+                        <h3>Store Location</h3>
+                        <p>Yamanaka Flowers<br>Village of Konohagakure</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Business Hours</h3>
+                        <p>Monday to Saturday: 8:00 AM - 7:00 PM<br>Sunday: 9:00 AM - 3:00 PM</p>
+                    </div>
+                    <div class="feature">
+                        <h3>Direct Contact</h3>
+                        <p>yamanakaflowers@gmail.com<br>0091 345 4710</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="site-footer">
+            <p>Yamanaka Flowers, Village of Konohagakure</p>
+            <p>Email: yamanakaflowers@gmail.com | Phone: 0991 345 4710</p>
+            <p>&copy; 2026 Yamanaka Flowers. Website developed by Jhairine A. Cruan.</p>
+        </footer>
+    </body>
 </html>
