@@ -228,3 +228,22 @@ function updateBouquet() {
     customSummary = names.join(", ");
     updateTotal();
 }
+
+flowerInputs.forEach(function (input) {
+    input.addEventListener("input", updateBouquet);
+});
+
+var clearButton = document.getElementById("clear-bouquet");
+if (clearButton) {
+    clearButton.addEventListener("click", function () {
+        flowerInputs.forEach(function (input) {
+            input.value = 0;
+        });
+        updateBouquet();
+    });
+}
+
+
+
+
+
