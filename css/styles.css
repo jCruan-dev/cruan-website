@@ -275,6 +275,49 @@ Uses the same palette as style.css
     color: #2F5D3A;
 }
 
+/* add to cart */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(74, 59, 50, 0.6);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal.open {
+    display: flex;
+}
+
+.modal-content {
+    position: relative;
+    width: 20rem;
+    max-width: 90%;
+    max-height: 90%;
+    overflow-y: auto;
+    padding: 1.5rem;
+    border-radius: 12px;
+    background-color: #FFF8F0;
+    text-align: center;
+}
+
+.modal-content img {
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.modal-content h3 {
+    margin: 0.75rem 0 0.25rem;
+}
+
+
+
 
 
 
