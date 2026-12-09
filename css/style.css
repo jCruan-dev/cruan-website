@@ -358,3 +358,15 @@ main .hero {
         bottom: 1rem;
     }
 }
+
+@media (min-width: 64rem) {
+    .form {
+        max-width: 80%;
+        width: 100%;
+        margin: 0 auto;
+    }
+    .form input, .form textarea {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
