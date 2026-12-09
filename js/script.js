@@ -169,3 +169,18 @@ var flowerInputs = document.querySelectorAll(".flower-qty");
 var arrangements = document.getElementById("arrangement");
 var quantity = document.getElementById("quantity");
 var total = document.getElementById("total");
+
+/* update the delivery total */
+function updateTotal() {
+    if (!arrangement) {
+        return;
+    }
+    var price = 0;
+    if (arrangement.value === "custom"){
+        price = customTotal;
+    } else {
+        price = Number(arrangement.value);
+    }
+    var ammount = price * Number(quantity.value);
+    total.textContent = "Total: ₱" + amount.toLocalString();
+}
