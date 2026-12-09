@@ -162,6 +162,33 @@ Uses the same palette as style.css
     display: none;
 }
 
+/* Bouquet builder */
+.flower-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.flower-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem;
+    border-left: 5px solid #E8A0BF;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
+.flower-row img {
+    flex-shrink: 0;
+    width: 4.5rem;
+    height: 4.5rem;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
 /* Catalog */
 .display {
     display: grid;
