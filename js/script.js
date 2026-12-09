@@ -368,3 +368,12 @@ topButton.title = "Back to top";
 topButton.textContent = "\u2191"; /* the up arrow */
 document.body,appendChild(topButton);
 
+/* show when scrolling */
+window.addEventListener("scroll", function () {
+    if (window.scrollY > 300) {
+        topButton.classList.add("show");
+    } else {
+        topButton.classList.remove("show");
+    }
+});
+
