@@ -184,3 +184,40 @@ function updateTotal() {
     var ammount = price * Number(quantity.value);
     total.textContent = "Total: ₱" + amount.toLocalString();
 }
+
+/* update the bouquet summary */
+function updateBouquet() {
+    var list = document.getElementById("bouquet-items");
+    var stems = 0;
+    var money = 0;
+    var names = [];
+    
+    list.innerHTML = "";
+
+    flowerInputs.forEach(function (input)) {
+        var count = Number(input.value);
+
+        if (count < 0 || isNan(count)) {
+            count = 0;
+        }
+        if (count > 12) {
+            count = 12;
+        }
+        input.value = count;
+
+        if (count > 0) {
+            var cost = coumt * Number(input.dataset.price);
+            var item = document.createElement("li");
+            item.textContent = count + "x " + input.dataset.name + " (₱" + cost.toLocalString() + ")";
+            list.appendChild(item);
+
+            stems = stems + count;
+            money = money + cost;
+            names.push(count + " " + input.dataset.name);
+        }
+    };
+
+    if (stems === 0) {
+        list.innerHTML
+    }
+}
