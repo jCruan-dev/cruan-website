@@ -338,7 +338,7 @@ main .hero {
     }
 
     .about h2 + p, .about p, .seasonal-arrangements h4, .seasonal-arrangements p {
-        text-align: left;
+        text-align: justify;
     }
 
     .back-to-top {
