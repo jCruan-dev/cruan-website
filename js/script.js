@@ -132,4 +132,22 @@ if (modal) {
     }
 
     /* open pop up if bouquet is clicked */
+    bouquetCards.forEach(function (card)) {
+        card.addEventListener("click", function () {
+            openModal(card);
+        });
+    };
+
+    /* close with the X button */
+    document.getElementById("close-modal").addEventListener("click", closeModal);
+
+    /* close when the background is clicked */
+    modal.addEventListener("click", function (event) {
+        if (event.target === modal) {
+            closeModal();
+        }
+
+    });
+
+    /* a
 }
