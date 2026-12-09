@@ -303,8 +303,14 @@ if (deliveryForm) {
             timeText = ", " + timeSelect.value;
         }
 
-        if ()
-    })
+        if (validZips.includes(zip.value.trim())) {
+            deliveryMessage.className = "message success";
+            deliveryMessage,textContent = "Great news, " + nameField.value.trim() + "We deliver to " + zip.value.trim() + ". " + quantity.value + " x " + orderName + "will go to " + addressField.value.trim() + " on " + dateInput.value + timeText + ".";
+        } else {
+            deliveryMessage.className = " message error";
+            deliveryMessage.textContent = "Sorry, we do not deliver to zip code " + zip.value.trim() + "yet. Try one of: " + validZips.join(", ") + ".";
+        }
+    });
 }
 
 
