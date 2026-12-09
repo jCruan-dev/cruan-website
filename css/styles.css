@@ -233,6 +233,27 @@ Uses the same palette as style.css
     padding-left: 1.2rem;
 }
 
+/* Bouquet collection */
+.bouquet-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.bouquet-card {
+    padding: 1rem;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(74, 59, 50, 0.1);
+    transition: box-shadow 0.2s;
+}
+
+.bouquet-card:hover {
+    box-shadow: 0 8px 20px rgba(74, 59, 50, 0.25)
+}
 
 
 
