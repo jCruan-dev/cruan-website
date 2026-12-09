@@ -313,5 +313,31 @@ if (deliveryForm) {
     });
 }
 
+/* for the filter buttons to work */
+var filterButtons = document.querySelectorAll(".filter-button[data-filter]");
+var galleryItems = document.querySelectorAll(".gallery-item");
+filterButtons.forEach(function (button) {
+    button.addEventListener("click", function () {
+        var filter = button.dataset.filter;
+
+        /* to highlight */
+        filterButtons.forEach(function (b) {
+            b.classList.remove("active-filter");
+        });
+        button.classList.add("active-filter");
+
+        /* show match */
+        galleryItems.forEach(function (item) {
+            if (filter === "all" || item.dataset.category === filter) {
+                item.classList.remove("hidden");
+            } else {
+                item.classList,add("hidden");
+            }
+        });
+    });
+});
+
+
+
 
 
