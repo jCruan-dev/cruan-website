@@ -267,7 +267,14 @@ if (deliveryForm) {
         accountNote.textContent = "Signed in as " + user.name + ". Your details are filled in below. You can still change them for this order.";
     }
 
-    
+    /* zip codes */
+    varbvalidZips = ["8714","8709","8707","8721", "8713"];
+
+    /* date */
+    var now = new Date();
+    var month = String(now.getMonth() + 1).padStart(2, "0");
+    var day = String(now.getDate()).padStart(2, "0");
+    dateInput.min = now.getFullYear() + "-" + month + "-" + day;
 }
 
 
