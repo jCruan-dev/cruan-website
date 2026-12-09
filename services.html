@@ -150,7 +150,29 @@
                  </div>
              </section>
 
-             
+             <!-- Delivery Order Form Section -->
+            <section id="order">
+                <h2>Plan Your Delivery</h2>
+                <p>Pick your flowers, check if we deliver to your area, and choose a date and time.</p>
+
+                <form class="form" id="delivery-form">
+                    <label for="arrangement">arrangement</label>
+                    <select id="arrangement" name="arrangement" required>
+                        <option value="">Choose an arrangement</option>
+                        <option value="1500">Fresh Arrangement (&#8369;1,500)</option>
+                        <option value="800">Daily Bouquet (&#8369;800)</option>
+                        <option value="5000">Wedding Design (&#8369;5,000)</option>
+                        <option value="2000">Anniversary Design (&#8369;2,000)</option>
+                        <option value="2500">Memorial Flowers (&#8369;2,500)</option>
+                        <option value="custom">Custom Bouquet (from the builder above)</option>
+                    </select>
+
+                    <label for="quantity">Quantity</label>
+                    <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
+
+                    
+                </form>
+            </section>
         </main>
     </body>
 </html>
