@@ -112,6 +112,26 @@ Uses the same palette as style.css
     color: #8A2A52;
 }
 
+/* Gallery */
+.filter-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+}
+
+.filter-button {
+    padding: 0.5rem 1.2rem;
+    border: 2px solid #2F5D3A;
+    border-radius: 999px;
+    background-color: transparent;
+    color: #2F5D3A;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
 /* Catalog */
 .display {
     display: grid;
