@@ -386,17 +386,16 @@ Uses the same palette as style.css
 
 /* Media queries */
 @media (min-width: 600px) {
-    .bouquet-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .feature-grid, .flower-list, .gallery-grid {
+    .bouquet-grid, .feature-grid, .flower-list, .gallery-grid{
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
 @media (min-width: 900px) {
-    .feature-grid, .flower-list, .gallery-grid {
+    .feature-grid, .gallery-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .story-layout {
         grid-template-columns: 1fr 1fr;
     }
 }
