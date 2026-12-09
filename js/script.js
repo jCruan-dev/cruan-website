@@ -159,3 +159,13 @@ if (modal) {
         closeModal();
     });
 }
+
+
+/* builder and delivery form */
+var customTotal = 0;
+var customSummary = "";
+
+var flowerInputs = document.querySelectorAll(".flower-qty");
+var arrangements = document.getElementById("arrangement");
+var quantity = document.getElementById("quantity");
+var total = document.getElementById("total");
