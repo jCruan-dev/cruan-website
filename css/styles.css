@@ -189,6 +189,34 @@ Uses the same palette as style.css
     border-radius: 8px;
 }
 
+.flower-row label {
+    flex: 1;
+    font-weight: 600;
+    color: #2F5D3A;
+}
+
+.stem-price {
+    display: block;
+    font-weight: 400;
+    font-size: 0.9rem;
+    color: #4A3B32;
+}
+
+.flower-qty {
+    width: 5rem;
+    padding: 0.6rem;
+    border: 2px solid #E8A0BF;
+    border-radius: 6px;
+    font: inherit;
+    color: #4A3B32;
+    background-color: #FFF8F0;
+}
+
+.flower-qty:focus {
+    outline: 3px solid #F4C95D;
+    border-color: #2F5D3A;
+}
+
 /* Catalog */
 .display {
     display: grid;
