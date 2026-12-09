@@ -316,9 +316,57 @@ Uses the same palette as style.css
     margin: 0.75rem 0 0.25rem;
 }
 
+.close-btn {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    border: none;
+    background: none;
+    color: #4A3B32;
+    font-size: 1.8rem;
+    line-height: 1;
+    cursor: pointer;
+}
 
+.form-group {
+    margin: 1rem 0;
+    text-align: left;
+}
 
+.form-group label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+    color: #2F5D3A;
+}
 
+.form-group select, .form-group input {
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid #E8A0BF;
+    border-radius: 6px;
+    font: inherit;
+    color: #4A3B32;
+    background-color: #FFFFFF;
+}
 
+.add-cart-btn {
+    width: 100%;
+    margin-top: 0.5rem;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 999px;
+    background-color: #2F5D3A;
+    color: #FFF8F0;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.add-cart-btn:hover {
+    background-color: #F4C95D;
+    color: #2F5D3A;
+}
 
 
