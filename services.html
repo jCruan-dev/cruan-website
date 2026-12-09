@@ -222,7 +222,25 @@
                 <button type="button" class="close-btn" id="close-modal">&times;</button>
                 <img id="modalImg" src="" alt="Selected bouquet">
                 <h3 id="modalTitle">Bouquet Name</h3>
+                <p id="modalPrice" class="price-range">&#8369;0</p>
 
+                <!-- Size -->
+                <div class="form-group">
+                    <label for="sizeSelect">Choose size:</label>
+                    <select id="sizeSelect">
+                        <option value="Small">Small</option>
+                        <option value="Medium" selected>Medium</option>
+                        <option value="Large">Large</option>
+                    </select>
+                </div>
+
+                <!-- Quantity -->
+                <div class="form-group">
+                    <label for="qtyInput">Quantity:</label>
+                    <input type="number" id="qtyInput" value="1" min="1" max="20">
+                </div>
+
+                <button type="button" class="add-to-cart-btn" id="add-cart">Add to Cart</button>
             </div>
         </div>
     </body>
