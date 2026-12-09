@@ -32,6 +32,17 @@ Uses the same palette as style.css
     margin-bottom: .75rem;
 }
 
+/* Forms */
+.form {
+    display: flex;
+    flex-direction: column;
+    max-width: 35rem;
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    border-radius: 8px;
+    background-color: #FFFFFF;
+}
+
 /* Catalog */
 .display {
     display: grid;
