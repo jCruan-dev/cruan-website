@@ -58,6 +58,11 @@ Uses the same palette as style.css
     background-color: #FFF8F0;
 }
 
+.form input:focus, .form select:focus, .form textarea:focus {
+    outline: 3px solid #F4C95D;
+    border-color: #2F5D3A;
+}
+
 /* Catalog */
 .display {
     display: grid;
