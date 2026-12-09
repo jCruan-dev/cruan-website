@@ -137,6 +137,31 @@ Uses the same palette as style.css
     color: #FFF8F0;
 }
 
+.gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.gallery-item p {
+    margin: 0.5rem 0 0;
+    text-align: center;
+    font-weight: 600;
+}
+
+.hidden {
+    display: none;
+}
+
 /* Catalog */
 .display {
     display: grid;
