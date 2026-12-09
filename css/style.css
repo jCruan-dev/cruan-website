@@ -242,7 +242,7 @@ main .hero {
     font-size: 1.5rem;
     line-height: 1;
     cursor: pointer;
-    transform: background-color 0.2s, color 0.2s;
+    transition: background-color 0.2s, color 0.2s;
 }
 
 .back-to-top.show {

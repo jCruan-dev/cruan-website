@@ -119,7 +119,7 @@ if (modal) {
 
     function openModal(card) {
         document.getElementById("modalTitle").textContent = card.dataset.title;
-        document.getElementById("modalPrice").textContent = card.dataset.proce;
+        document.getElementById("modalPrice").textContent = card.dataset.price;
         document.getElementById("modalImg").src = card.dataset.img;
         document.getElementById("modalImg").alt = card.dataset.title;
         document.getElementById("qtyInput").value = 1;
@@ -166,7 +166,7 @@ var customTotal = 0;
 var customSummary = "";
 
 var flowerInputs = document.querySelectorAll(".flower-qty");
-var arrangements = document.getElementById("arrangement");
+var arrangement = document.getElementById("arrangement");
 var quantity = document.getElementById("quantity");
 var total = document.getElementById("total");
 
@@ -181,8 +181,8 @@ function updateTotal() {
     } else {
         price = Number(arrangement.value);
     }
-    var ammount = price * Number(quantity.value);
-    total.textContent = "Total: ₱" + amount.toLocalString();
+    var amount = price * Number(quantity.value);
+    total.textContent = "Total: ₱" + amount.toLocaleString();
 }
 
 /* update the bouquet summary */
@@ -197,7 +197,7 @@ function updateBouquet() {
     flowerInputs.forEach(function (input) {
         var count = Number(input.value);
 
-        if (count < 0 || isNan(count)) {
+        if (count < 0 || isNaN(count)) {
             count = 0;
         }
         if (count > 12) {
@@ -206,9 +206,9 @@ function updateBouquet() {
         input.value = count;
 
         if (count > 0) {
-            var cost = coumt * Number(input.dataset.price);
+            var cost = count * Number(input.dataset.price);
             var item = document.createElement("li");
-            item.textContent = count + "x " + input.dataset.name + " (₱" + cost.toLocalString() + ")";
+            item.textContent = count + "x " + input.dataset.name + " (₱" + cost.toLocaleString() + ")";
             list.appendChild(item);
 
             stems = stems + count;
@@ -222,7 +222,7 @@ function updateBouquet() {
     }
 
     document.getElementById("bouquet-count").textContent = stems;
-    document.getElementById("bouquet-total").textContent = "Bouquet total: ₱" + money.toLocalString();
+    document.getElementById("bouquet-total").textContent = "Bouquet total: ₱" + money.toLocaleString();
 
     customTotal = money;
     customSummary = names.join(", ");
@@ -268,7 +268,7 @@ if (deliveryForm) {
     }
 
     /* zip codes */
-    varbvalidZips = ["8714","8709","8707","8721", "8713"];
+    var validZips = ["8714","8709","8707","8721", "8713"];
 
     /* date */
     var now = new Date();
@@ -281,7 +281,7 @@ if (deliveryForm) {
 
     /* characters in the card message */
     card.addEventListener("input", function () {
-        cardCount.timeSelect = card.value.length;
+        cardCount.textContent = card.value.length;
     });
 
     /* when is the form sent */
@@ -292,7 +292,7 @@ if (deliveryForm) {
         if (arrangement.value === "custom") {
             if (customTotal === 0) {
                 deliveryMessage.className = "message error";
-                deliveryMessage.textContent = "Your custom bouquet is empty. Oick some flowers in the builder first.";
+                deliveryMessage.textContent = "Your custom bouquet is empty. Pick some flowers in the builder first.";
                 return;
             }
             orderName = "Custom Bouquet (" + customSummary + ")";
@@ -305,10 +305,10 @@ if (deliveryForm) {
 
         if (validZips.includes(zip.value.trim())) {
             deliveryMessage.className = "message success";
-            deliveryMessage,textContent = "Great news, " + nameField.value.trim() + "We deliver to " + zip.value.trim() + ". " + quantity.value + " x " + orderName + "will go to " + addressField.value.trim() + " on " + dateInput.value + timeText + ".";
+            deliveryMessage.textContent = "Great news, " + nameField.value.trim() + ". We deliver to " + zip.value.trim() + ". " + quantity.value + " x " + orderName + "will go to " + addressField.value.trim() + " on " + dateInput.value + timeText + ".";
         } else {
-            deliveryMessage.className = " message error";
-            deliveryMessage.textContent = "Sorry, we do not deliver to zip code " + zip.value.trim() + "yet. Try one of: " + validZips.join(", ") + ".";
+            deliveryMessage.className = "message error";
+            deliveryMessage.textContent = "Sorry, we do not deliver to zip code " + zip.value.trim() + " yet. Try one of: " + validZips.join(", ") + ".";
         }
     });
 }
