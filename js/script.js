@@ -100,5 +100,14 @@ if (signinForm) {
             signinMessage.className = "message error";
             signinMessage.textContent = "Sorry, your browser would not let us save your details.";
         }
-    })
+    });
+
+    signoutButton.addEventListener("click", function () {
+        removeUser();
+        signinForm.reset();
+        showSignedOut();
+        updateAccountLink();
+        signinMessage.className = "message success";
+        signinMessage.textContent = "You have signed out."
+    });
 }
