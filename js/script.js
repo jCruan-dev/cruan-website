@@ -366,7 +366,7 @@ topButton.type = "button";
 topButton.className = "back-to-top";
 topButton.title = "Back to top";
 topButton.textContent = "\u2191"; /* the up arrow */
-document.body,appendChild(topButton);
+document.body.appendChild(topButton);
 
 /* show when scrolling */
 window.addEventListener("scroll", function () {
