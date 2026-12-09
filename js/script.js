@@ -377,3 +377,8 @@ window.addEventListener("scroll", function () {
     }
 });
 
+/* scroll scroll to the top when clicked */
+topButton.addEventListener("click", function () {
+    window.scrollTo({top: 0, behavior: "smooth"});
+});
+
