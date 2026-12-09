@@ -356,8 +356,15 @@ if (contactForm) {
         contactMessage.className = "message success";
         contactMessage.textContent = "Thank you, " + name + "! We got your message and will reply soon.";
         contactForm.reset();
-    })
+    });
 }
 
-
+/* finalllyyyyyyyy */
+/* back to top button */
+var topButton = document.createElement("button");
+topButton.type = "button";
+topButton.className = "back-to-top";
+topButton.title = "Back to top";
+topButton.textContent = "\u2191"; /* the up arrow */
+document.body,appendChild(topButton);
 
