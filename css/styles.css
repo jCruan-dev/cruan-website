@@ -132,6 +132,11 @@ Uses the same palette as style.css
     transition: background-color 0.2s, color 0.2s;
 }
 
+.filter-button:hover, .filter-button.active-filter {
+    background-color: #2F5D3A;
+    color: #FFF8F0;
+}
+
 /* Catalog */
 .display {
     display: grid;
