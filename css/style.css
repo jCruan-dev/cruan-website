@@ -267,11 +267,17 @@ main .hero {
     .feature-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+    .main p {
+        text-align: justify;
+    }
 }
 
 @media (min-width: 900px) {
     .feature-grid {
         grid-template-columns: repeat(3, 1fr);
+    }
+    .main p {
+        text-align: justify;
     }
 }
 
@@ -295,6 +301,9 @@ main .hero {
     }
     .seasonal-arrangements {
         padding: 3rem 1.5rem;
+    }
+    .main p {
+        text-align: justify;
     }
 }
 
@@ -338,6 +347,9 @@ main .hero {
     }
 
     .about h2 + p, .about p, .seasonal-arrangements h4, .seasonal-arrangements p {
+        text-align: justify;
+    }
+    .main p {
         text-align: justify;
     }
 
