@@ -297,3 +297,52 @@ main .hero {
         padding: 3rem 1.5rem;
     }
 }
+
+@media (max-width: 599px) {
+    .brand-name {
+        font-size: 1.25rem;
+    }
+
+    .main-nav {
+        width: 100%;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+    }
+
+    .main-nav a {
+        text-align: center;
+    }
+    main section {
+        padding: 2rem 1rem;
+    }
+
+    .seasonal-arrangements {
+        padding: 2rem 1rem;
+    }
+
+    .hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .tagline {
+        font-size: 1.05rem;
+    }
+    .arrangement-grid {
+        grid-template-columns: 1fr;
+    }
+    .arrangement-grid img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .about h2 + p, .about p, .seasonal-arrangements h4, .seasonal-arrangements p {
+        text-align: left;
+    }
+
+    .back-to-top {
+        right: 1rem;
+        bottom: 1rem;
+    }
+}
