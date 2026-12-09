@@ -163,8 +163,9 @@
                 <h2>Plan Your Delivery</h2>
                 <p>Pick your flowers, check if we deliver to your area, and choose a date and time.</p>
 
+                    <p class="account-note" id="account-note">Have an account? <a href="sign.html">Sign in</a> and we will fill in your details for you.</p>
                 <form class="form" id="delivery-form">
-                    <label for="arrangement">arrangement</label>
+                    <label for="arrangement">Arrangement</label>
                     <select id="arrangement" name="arrangement" required>
                         <option value="">Choose an arrangement</option>
                         <option value="1500">Fresh Arrangement (&#8369;1,500)</option>
@@ -178,11 +179,28 @@
                     <label for="quantity">Quantity</label>
                     <input type="number" id="quantity" name="quantity" min="1" max="10" value="1" required>
 
+                    <label for="order-name">Your name</label>
+                    <input type="text" id="order-name" name="order-name" required>
+
+                    <label for="order-phone">Phone number</label>
+                    <input type="tel" id="order-phone" name="order-phone" required>
+
+                    <label for="order-address">Delivery address</label>
+                    <textarea id="order-address" name="order-address" rows="3" required></textarea>
+
                     <label for="zip">Delivery zip code</label>
                     <input type="text" id="zip" name="zip" maxlength="4" placeholder="ex. 8714" required>
 
                     <label for="date">Delivery date</label>
                     <input type="date" id="date" name="date" required>
+
+                    <label for="time">Delivery time window</label>
+                    <select id="time" name="time" required>
+                        <option value="">Choose a time</option>
+                        <option>Morning (8:00 AM - 12:00PM)</option>
+                        <option>Afternoon (12:00 PM - 4:00 PM)</option>
+                        <option>Evening (4:00 PM - 8:00 PM)</option>
+                    </select>
 
                     <label for="card">Card message</label>
                     <textarea id="card" name="card" rows="4" maxlength="150" placeholder="Write the message to print on the card."></textarea>
@@ -197,5 +215,15 @@
                  <p class="message" id="delivery-message"></p>
             </section>
         </main>
+
+        <!-- Add to cart pop-up (another js)-->
+        <div id="cartModal" class="modal">
+            <div class="modal-content">
+                <button type="button" class="close-btn" id="close-modal">&times;</button>
+                <img id="modalImg" src="" alt="Selected bouquet">
+                <h3 id="modalTitle">Bouquet Name</h3>
+
+            </div>
+        </div>
     </body>
 </html>
