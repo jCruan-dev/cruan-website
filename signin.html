@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewpoint" content="width=device-width, initial-scale=1.0">
+        <title>Sign In | Yamanaka Flowers</title>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Nunito:wght@400;600&display=swap" rel="stylesheet">
+
+        <!-- Stylesheets -->
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/styles.css">
+    </head>
+
+    <body>
+
+        <!-- Header: business name, logo, and nav buttons -->
+        <header class="site-header">
+            <a class="brand" href="index.html">
+                <img src="images/logo.png" alt="Yamanaka Flowers logo" class="logo">
+                <span class="brand-name">Yamanaka Flowers</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Service &amp; Catalog</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact &amp; Inquiries</a></li>
+                    <li><a href="signin.html" id="account-link" class="active">Sign In</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+
+            <!-- Page banner -->
+            <section class="hero">
+                <h1 id="signin-heading">Sign In</h1>
+                <p class="tagline">Save your details once and we will fill them in whenever you order.</p>
+            </section>
+
+            <!-- Sign in form section -->
+            <section id="account">
+                <h2 id="form-title">Your Details</h2>
+
+                <form class="form" id="signin-form">
+                    <label for="signin-name">Full name</label>
+                    <input type="text" id="signin-name" name="name" required>
+
+                    <label for="signin-email">Email Address</label>
+                    <input type="email" id="signin-email" name="email" required>
+
+                    <label for="signin-phone">Phone Number</label>
+                    <input type="tel" id="signin-phone" name="phone" required>
+
+                    <label for="signin-address">Delivery Address</label>
+                    <textarea id="signin-address" name="address" rows="3" required></textarea>
+
+                    <label for="signin-zip">Zip Code</label>
+                    <input type="text" id="signin-zip" name="zip" maxlength="4" inputmode="numeric" pattern="[0-9]{4}" placeholder="ex. 0991" required>
+
+                    <button type="submit" class="cta-button" id="signin-button">Sign In</button>
+                    <button type="button" class="filter-button hidden" id="signout-button">Sign Out</button>
+                </form>
+
+                <!-- result message (need js)-->
+                <p class="counter">Your details are saved.</p>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <p>Yamanaka Flowers, Village of Konohagakure</p>
+            <p>Email: yamanakaflowers@gmail.com | Phone: 0091 345 4710</p>
+            <p>&copy; 2026 Yamanaka Flowers. Website developed by Jhairine A. Cruan.</p>
+        </footer>
+    </body>
+</html>
