@@ -63,6 +63,19 @@ Uses the same palette as style.css
     border-color: #2F5D3A;
 }
 
+.form label:first-child {
+    margin-top: 0;
+}
+
+.form .cta-button {
+    align-self: flex-start;
+    margin-top: 1.5rem;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+}
+
 /* Catalog */
 .display {
     display: grid;
