@@ -132,11 +132,11 @@ if (modal) {
     }
 
     /* open pop up if bouquet is clicked */
-    bouquetCards.forEach(function (card)) {
+    bouquetCards.forEach(function (card) {
         card.addEventListener("click", function () {
             openModal(card);
         });
-    };
+    });
 
     /* close with the X button */
     document.getElementById("close-modal").addEventListener("click", closeModal);
@@ -194,7 +194,7 @@ function updateBouquet() {
     
     list.innerHTML = "";
 
-    flowerInputs.forEach(function (input)) {
+    flowerInputs.forEach(function (input) {
         var count = Number(input.value);
 
         if (count < 0 || isNan(count)) {
@@ -215,7 +215,7 @@ function updateBouquet() {
             money = money + cost;
             names.push(count + " " + input.dataset.name);
         }
-    };
+    });
 
     if (stems === 0) {
         list.innerHTML = "<li>No flowers picked yet.</li>";
