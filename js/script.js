@@ -243,7 +243,23 @@ if (clearButton) {
     });
 }
 
+var deliveryForm = document.getElementById("delivery-form");
 
+if (deliveryForm) {
+    var zip = document.getElementById("zip");
+    var dateInput = document.getElementById("date");
+    var timeSelect = document.getElementById("time");
+    var card = document.getElementById("card");
+    var cardCount = document.getElementById("card-count");
+    var deliveryMessage = document.getElementById("delivery-message");
+
+    var nameField = document.getElementById("order-name");
+    var phoneField = document.getElementById("order-phone");
+    var addressField = document.getElementById("order-address");
+    var accountNote = document.getElementById("account-note");
+
+    /* automatic filled in details */
+}
 
 
 
