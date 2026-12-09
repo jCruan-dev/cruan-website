@@ -337,7 +337,27 @@ filterButtons.forEach(function (button) {
     });
 });
 
+/* thank you message */
+var contactForm = document.getElementById("contact-form");
 
+if (contactForm) {
+    var contactMessage = document.getElementById("contact-message");
+
+    /* autofills */
+    if (user) {
+        document.getElementById("name").value = user.name;
+        document.getElementById("email").value = user.email;
+    }
+
+    contactForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        var name = document.getElementById("name").value.trim();
+        contactMessage.className = "message success";
+        contactMessage.textContent = "Thank you, " + name + "! We got your message and will reply soon.";
+        contactForm.reset();
+    })
+}
 
 
 
