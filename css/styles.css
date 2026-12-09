@@ -369,4 +369,17 @@ Uses the same palette as style.css
     color: #2F5D3A;
 }
 
+/* Sign in */
+.form .filter-button {
+    align-self: flex-start;
+    margin-top: 1rem;
+}
 
+.account-note {
+    font-weight: 600;
+    color: #2F5D3A;
+}
+
+.account-note a {
+    color: #2F5D3A;
+}
