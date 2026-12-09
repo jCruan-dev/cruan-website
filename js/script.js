@@ -111,3 +111,25 @@ if (signinForm) {
         signinMessage.textContent = "You have signed out."
     });
 }
+
+/* for the bouquet collection pop-up in services html */
+var modal = document.getElementById("cartModal");
+if (modal) {
+    var bouquetCards = document.querySelectorAll(".bouquet-card");
+
+    function openModal(card) {
+        document.getElementById("modalTitle").textContent = card.dataset.title;
+        document.getElementById("modalPrice").textContent = card.dataset.proce;
+        document.getElementById("modalImg").src = card.dataset.img;
+        document.getElementById("modalImg").alt = card.dataset.title;
+        document.getElementById("gtyInput").value = 1;
+        modal.classList.add("open");
+    }
+
+    function closeModal() {
+        modal.classList.remove("open");
+
+    }
+
+    /* open pop up if bouquet is clicked */
+}
