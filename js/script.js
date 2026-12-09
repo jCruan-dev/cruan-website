@@ -218,6 +218,13 @@ function updateBouquet() {
     };
 
     if (stems === 0) {
-        list.innerHTML
+        list.innerHTML = "<li>No flowers picked yet.</li>";
     }
+
+    document.getElementById("bouquet-count").textContent = stems;
+    document.getElementById("bouquet-total").textContent = "Bouquet total: ₱" + money.toLocalString();
+
+    customTotal = money;
+    customSummary = names.join(", ");
+    updateTotal();
 }
