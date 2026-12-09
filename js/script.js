@@ -275,6 +275,36 @@ if (deliveryForm) {
     var month = String(now.getMonth() + 1).padStart(2, "0");
     var day = String(now.getDate()).padStart(2, "0");
     dateInput.min = now.getFullYear() + "-" + month + "-" + day;
+
+    arrangement.addEventListener("change", updateTotal);
+    quantity.addEventListener("input", updateTotal);
+
+    /* characters in the card message */
+    card.addEventListener("input", function () {
+        cardCount.timeSelect = card.value.length;
+    });
+
+    /* when is the form sent */
+    deliveryForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        var orderName = arrangement.options[arrangement.selectedIndex].text;
+        if (arrangement.value === "custom") {
+            if (customTotal === 0) {
+                deliveryMessage.className = "message error";
+                deliveryMessage.textContent = "Your custom bouquet is empty. Oick some flowers in the builder first.";
+                return;
+            }
+            orderName = "Custom Bouquet (" + customSummary + ")";
+        }
+
+        var timeText = "";
+        if (timeSelect && timeSelect.value !== "") {
+            timeText = ", " + timeSelect.value;
+        }
+
+        if ()
+    })
 }
 
 
