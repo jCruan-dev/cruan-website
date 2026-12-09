@@ -259,6 +259,15 @@ if (deliveryForm) {
     var accountNote = document.getElementById("account-note");
 
     /* automatic filled in details */
+    if (user) {
+        nameField.value = user.name;
+        phoneField.value = user.phone;
+        addressField.value = user.address;
+        zip.value = user.zip;
+        accountNote.textContent = "Signed in as " + user.name + ". Your details are filled in below. You can still change them for this order.";
+    }
+
+    
 }
 
 
