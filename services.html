@@ -69,6 +69,7 @@
                 </div>
             </section>
 
+            <!-- Bouquet Collection Section -->
             <section id="collection">
                 <h2>Our Bouquet collection</h2>
                 <p>Click a bouquet to choose its size and quantity.</p>
@@ -89,8 +90,31 @@
                         <h3>Amber Love Gerbera Bouquet</h3>
                         <p class="price-range">&#8369;1,200 - &#8369;1,800</p>
                     </div>
+                    <div class="bouquet-card" data-title="Suzi Preserved Flower Bouquet" data-price="&#8369;4,200 - &#8369;5,500" data-img="images/image4.jpg">
+                        <img src="image/image4.jpg" alt="Suzi Preserved Flower Bouquet">
+                        <h3>Suzi Preserved Flower Bouquet</h3>
+                        <p class="price-range">&#8369;4,200 - &#8369;5,500</p>
+                    </div>
                 </div>
             </section>
+
+            <!-- Build your own Bouquet section -->
+             <section id="builder">
+                <h2>Build Your Own Bouquet</h2>
+                <p>Choose how many stems of each flower you want (up to 12 of each).</p>
+
+                <div class="flower-list">
+                    <div class="flower-row">
+                        <label for="flower-rose">Rose <span class="stem-price">&#8369;100 each</span></label>
+                        <input type="number" id="flower-rose" class="flower-qty" data-name="Rose" data-price="100" min="0" max="12" value="0">
+                    </div>
+                    <div class="flower-row">
+                        <label for="flower-tulip">Tulip <span class="stem-price">&#8369;80 each</span></label>
+                        <input type="number" id="flower-tulip" class="flower-qty" data-name="Tulip" data-price="80" min="0" max="12" value="0">
+                    </div>
+                    <div class=""
+                </div>
+             </section>
         </main>
     </body>
 </html>
