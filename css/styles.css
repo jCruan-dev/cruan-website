@@ -383,3 +383,20 @@ Uses the same palette as style.css
 .account-note a {
     color: #2F5D3A;
 }
+
+/* Media queries */
+@media (min-width: 600px) {
+    .bouquet-grid {
+        grid-template-columns: repeat(1fr);
+    }
+
+    .feature-grid, .flower-list, .gallery-grid {
+        grid-template-columns: repeat(1fr);
+    }
+}
+
+@media (mid-width: 900px) {
+    .feature-grid, .flower-list, .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
