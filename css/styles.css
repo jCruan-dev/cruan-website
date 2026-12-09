@@ -76,6 +76,19 @@ Uses the same palette as style.css
     font-weight: 600;
 }
 
+.counter {
+    margin: 0.25rem 0 0;
+    font-size: 0.9rem;
+    text-align: right;
+}
+
+.total {
+    margin: 1rem 0 0;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2F5D3A;
+}
+
 /* Catalog */
 .display {
     display: grid;
