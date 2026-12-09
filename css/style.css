@@ -265,3 +265,26 @@ main .hero {
         grid-template-columns: repeat(3, 1fr);
     }
 }
+
+@media (max-width: 899px) {
+    .site-header {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    .logo {
+        width: 6rem;
+        height: 6rem;
+    }
+
+    .main-nav ul {
+        justify-content: center;
+    }
+
+    main .hero {
+        padding: 3.5rem 1.5rem;
+    }
+    .seasonal-arrangements {
+        padding: 3rem 1.5rem;
+    }
+}
