@@ -49,6 +49,15 @@ Uses the same palette as style.css
     color: #2F5D3A;
 }
 
+.form input, .form select, .form textarea {
+    padding: 0.7rem;
+    border: 2px solid #E8A0BF;
+    border-radius: 6px;
+    font: inherit;
+    color: #4A3B32;
+    background-color: #FFF8F0;
+}
+
 /* Catalog */
 .display {
     display: grid;
